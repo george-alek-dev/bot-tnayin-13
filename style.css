@@ -1,0 +1,21 @@
+.heat{
+    border: 1px solid black;
+    height: fit-content;
+    background-image: url(images/bot13.webp);
+    background-size: cover;
+}
+.titl{
+    line-height: 40px;
+}
+.titl h1{
+    font-size: 60px;
+}
+.serv-box{
+    width: 30%;
+    height: 300px;
+}
+.serv-box img{
+    width: 100%;
+    height: 80%;
+    object-fit: cover;
+}
